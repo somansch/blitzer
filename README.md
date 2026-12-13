@@ -1131,7 +1131,6 @@ The recommended way. Blitzer.de is in the default list of the Marketplace - the 
 
 1. Click the button above, or open Marketplace (HACS) in Home Assistant and search for "Blitzer.de"
 2. Click **Download**
-3. Restart Home Assistant
 
 ### Manual
 
