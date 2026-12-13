@@ -1,3 +1,4 @@
+<!-- ha-marketplace:exclude-start -->
 # <img src="https://raw.githubusercontent.com/somansch/blitzer/main/custom_components/blitzer/brand/icon.png" width="40" height="40" align="top"> Blitzer.de Integration for Home Assistant - speed controls and traffic hazards on your map
 
 [![Marketplace (HACS)](https://img.shields.io/badge/Marketplace%20%28HACS%29-Default-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=somansch&repository=blitzer&category=Integration)
@@ -5,7 +6,7 @@
 [![License](https://img.shields.io/github/license/somansch/blitzer?style=for-the-badge)](https://github.com/somansch/blitzer/blob/main/LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/somansch/blitzer/total?style=for-the-badge&label=Downloads)](https://github.com/somansch/blitzer/releases)
 [![Downloads latest](https://img.shields.io/github/downloads/somansch/blitzer/latest/total?style=for-the-badge&label=Downloads%20latest)](https://github.com/somansch/blitzer/releases/latest)
-[![Version](https://img.shields.io/github/v/release/somansch/blitzer?style=for-the-badge&label=Version&color=e83ef7)](https://github.com/somansch/blitzer/releases/latest)
+[![Version](https://img.shields.io/github/v/release/somansch/blitzer?style=for-the-badge&label=Version&color=e83ef7)](https://github.com/somansch/blitzer/releases/latest) <!-- ha-marketplace:exclude-end -->
 [![Buy me a coffee](https://img.shields.io/badge/-Buy%20me%20a%20%E2%98%95%2F%F0%9F%8D%BA-ff6b6b?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/ou4lgpvlju)
 
 > **Unofficial.** Not affiliated with, endorsed by or supported by Blitzer.de. "Blitzer.de" and its symbols belong to their owner.
@@ -47,7 +48,7 @@ A third thing lives on the card alone, not in an entity: the [traffic flow](#tra
 
 ## Quick start
 
-1. **Install** via [Marketplace (HACS)](#marketplace-hacs) or [manually](#manual), then restart Home Assistant.
+1. **Install** via [Marketplace (HACS)](#marketplace-hacs) or [manually](#manual).
 2. Go to **Settings → Devices & Services → Add Integration** / **Einstellungen → Geräte & Dienste → Integration hinzufügen** and search for "Blitzer.de". Name your first entry and pick a search mode ([Adding an area, tracker or route](#adding-an-area-tracker-or-route)).
 3. Choose what to report: the three installation forms, the seventeen [control types](#control-types--kontrollarten), and the ten [hazard types](#hazard-types--gefahren). Hazards stay off until you switch them on.
 4. Put it on a dashboard. **Add card → Blitzer.de** gives you the [card that comes with the integration](#blitzer-card). Or drop the area's `blitzer_<area>_controls` and `blitzer_<area>_hazards` sources into the [map card](#map-card), or use the ready-made [Markdown card](#markdown-card).
