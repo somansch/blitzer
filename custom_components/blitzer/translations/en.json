@@ -847,6 +847,10 @@
         "live_route_failing": {
             "title": "{name}: TomTom gives no route",
             "description": "The live route **{name}** has had no answer from TomTom {count} times in a row. The last reason:\n\n`{reason}`\n\nThe search goes on along the route as it last was, and the travel time stays at its last figure. A key that has no free requests left this month gets them back with the new month; fewer are spent with a longer interval or tighter hours, under the entry's **Configure**. This repair goes away with TomTom's next answer."
+        },
+        "successor": {
+            "title": "Blitzer.de is no longer maintained: please move to TomTom",
+            "description": "This integration gets no more fixes, and its repository will be closed in 2027. It keeps running for as long as blitzer.de answers it, but if something changes there, it stops for good.\n\nIts successor is **TomTom**, by the same author: blitzer.de's speed cameras and checks, plus TomTom's jams, closures, roadworks and accidents. It needs a free API key.\n\nYour entries, dashboards and automations are not taken over. **Learn more** leads to the website: try TomTom's card live in your browser there, without installing anything, and follow the guide with every step and what corresponds to what.\n\nThis message goes away once you have deleted the Blitzer.de entries. Choose **Ignore** if you want to stay for now."
         }
     }
 }

@@ -11,7 +11,9 @@
 
 > **Unofficial.** Not affiliated with, endorsed by or supported by Blitzer.de. "Blitzer.de" and its symbols belong to their owner.
 
-> **No longer developed.** Its successor is **[TomTom](https://github.com/somansch/tomtom)**: blitzer.de's reports built in, plus TomTom's own jams, closures, roadworks, accidents and road weather in more than 70 countries, Lufop speed cameras, a route planner on the card and 30 languages. Blitzer.de keeps working as it is, but gets no new features.
+> **No longer developed.** Its successor is **[TomTom](https://github.com/somansch/tomtom)**: blitzer.de's reports built in, plus TomTom's own jams, closures, roadworks, accidents and road weather in more than 70 countries, Lufop speed cameras, a route planner on the card and 30 languages. **[Try its card live in your browser](https://somansch.github.io/tomtom/)**, on the roads of a made-up town - the documentation is there too, in 30 languages.
+>
+> Blitzer.de gets no more fixes, and **this repository will be closed in 2027**. An installed version keeps running for as long as blitzer.de answers it. **[How to move to TomTom](https://somansch.github.io/tomtom/docs/moving/)** ([auf Deutsch](https://somansch.github.io/tomtom/de/docs/moving/)) has every step and what corresponds to what.
 
 <img src="https://raw.githubusercontent.com/somansch/blitzer/main/docs/blitzer-card-default.png" alt="The Blitzer card in its three formats: portrait with the map above the list, landscape with them side by side and the traffic flow coloured along its route, and the minimal line counting everything reported, what of it is new, and what the jams among it cost" width="100%">
 

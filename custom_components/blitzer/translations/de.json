@@ -847,6 +847,10 @@
         "live_route_failing": {
             "title": "{name}: TomTom liefert keine Route",
             "description": "Die Live-Route **{name}** hat {count}-mal in Folge keine Antwort von TomTom bekommen. Der letzte Grund:\n\n`{reason}`\n\nGesucht wird weiter entlang der Route, wie sie zuletzt war, und die Fahrzeit bleibt bei ihrem letzten Wert. Ein Key ohne freie Anfragen in diesem Monat bekommt sie mit dem neuen Monat zurück; weniger verbraucht ein längeres Intervall oder ein engeres Zeitfenster, unter **Konfigurieren** des Eintrags. Diese Reparatur verschwindet mit der nächsten Antwort von TomTom."
+        },
+        "successor": {
+            "title": "Blitzer.de wird nicht mehr gepflegt: bitte auf TomTom umsteigen",
+            "description": "Diese Integration bekommt keine Korrekturen mehr, und ihr Repository wird 2027 geschlossen. Sie läuft weiter, solange blitzer.de ihr antwortet. Ändert sich dort etwas, fällt sie endgültig aus.\n\nIhr Nachfolger ist **TomTom**, vom selben Autor: die Blitzer und Kontrollen von blitzer.de, dazu TomToms Staus, Sperrungen, Baustellen und Unfälle. Es braucht einen kostenlosen API-Schlüssel.\n\nDeine Einträge, Dashboards und Automationen werden nicht übernommen. **Mehr erfahren** führt zur Website: Dort kannst du die Karte von TomTom live im Browser ausprobieren, ohne etwas zu installieren, und findest die Anleitung mit allen Schritten und einer Übersicht, was wem entspricht.\n\nDiese Meldung verschwindet, sobald du die Einträge von Blitzer.de gelöscht hast. Wähle **Ignorieren**, wenn du vorerst bleiben möchtest."
         }
     }
 }

@@ -314,10 +314,39 @@ def websocket_route(
     )
 
 
+# The integration has a successor, and its repository closes in 2027. Said
+# once per installation under Settings -> System -> Repairs, where it can be
+# ignored for good; it goes with the last entry.
+SUCCESSOR_ISSUE = "successor"
+SUCCESSOR_URL = "https://somansch.github.io/tomtom/{language}docs/moving/"
+SUCCESSOR_LANGUAGES = ("de", "fr")
+
+
+@callback
+def _async_announce_successor(hass: HomeAssistant) -> None:
+    """Tell whoever still runs Blitzer.de that TomTom has taken over, with the
+    way there behind "Learn more"."""
+    language = str(hass.config.language or "")[:2].lower()
+    ir.async_create_issue(
+        hass,
+        DOMAIN,
+        SUCCESSOR_ISSUE,
+        is_fixable=False,
+        severity=ir.IssueSeverity.WARNING,
+        translation_key=SUCCESSOR_ISSUE,
+        learn_more_url=SUCCESSOR_URL.format(
+            language=f"{language}/" if language in SUCCESSOR_LANGUAGES else ""
+        ),
+    )
+
+
 async def async_setup_entry(hass: HomeAssistant, config_entry: ConfigEntry) -> bool:
     """Set up Integration from a config entry."""
 
     hass.data.setdefault(DOMAIN, {})
+    # Before anything is fetched: an entry blitzer.de does not answer has
+    # all the more reason to say so.
+    _async_announce_successor(hass)
 
     # Initialise the coordinator that manages data updates from your api.
     # This is defined in coordinator.py
@@ -554,6 +583,7 @@ async def async_remove_entry(hass: HomeAssistant, config_entry: ConfigEntry) -> 
     if hass.config_entries.async_entries(DOMAIN):
         return
 
+    ir.async_delete_issue(hass, DOMAIN, SUCCESSOR_ISSUE)
     await async_forget_key(hass)
     await async_unregister_resource(hass, CARD_RESOURCE_PATHS)
 

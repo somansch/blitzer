@@ -2,6 +2,15 @@
 
 All notable changes to this integration are documented here.
 
+## v4.2.2
+
+The last release. Blitzer.de is no longer maintained, and its repository will be closed in 2027; the successor is [TomTom](https://github.com/somansch/tomtom).
+
+### Added
+- **A repair that says so.** After the update, **Settings → System → Repairs** names the successor once, with a link to [the guide for moving](https://somansch.github.io/tomtom/docs/moving/). It goes away with the last Blitzer.de entry, and can be ignored for good.
+
+Nothing else changes: the integration keeps running for as long as blitzer.de answers it.
+
 ## v4.2.1
 
 A release of fixes only, from a review of the whole integration - the last of its kind: Blitzer.de gets no new features, its successor is [TomTom](https://github.com/somansch/tomtom).
